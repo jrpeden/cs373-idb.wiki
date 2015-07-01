@@ -7,11 +7,11 @@ The IMDBallers are:
 + Josh Tiras
 
 ## Introduction
-### Problem
+### The Problem
 ### Use Cases
 
 ## Design
-### Restful API
+### Our Restful API
 ### Models
 
 ## Tests
