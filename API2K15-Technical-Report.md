@@ -1,5 +1,5 @@
-# IMDBallers Technical Report
-The IMDBallers are:
+# API2K15 Technical Report
+The API2K15 team is:
 + Perry Feng
 + Brandon Gottesman
 + Zach Okruhlic
