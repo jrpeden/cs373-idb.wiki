@@ -33,3 +33,9 @@ Our tables are implemented using [Angular UI Grid](http://ui-grid.info/).
 ### Models
 
 ## Tests
+
+## Data Analysis
+-how i scraped
+-what tool use
+-data gathered
+
