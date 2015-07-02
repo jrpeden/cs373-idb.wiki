@@ -26,6 +26,8 @@ The site is currently being hosted on [Rackspace's](http://www.rackspace.com/) c
 		- vendors // contains third party libraries and packages
 	- templates // contains front-end views
 
+Our tables are implemented using [Angular UI Grid](http://ui-grid.info/).
+
 ## Design
 ### Our Restful API
 ### Models
