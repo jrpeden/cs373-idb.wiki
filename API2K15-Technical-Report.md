@@ -8,6 +8,7 @@ The API2K15 team is:
 
 ## Introduction
 ### The Problem
+For this project, we must create an IMDB-style database and website to track something. We chose to track National Basketball Association (NBA) statistics for the 2014-2015 season. We are organizing our data into three models, which are **players**, **teams**, and **games**. Our models and the RESTful API we use to access them are described in more detail below.
 ### Use Cases
 
 ## Architecture
