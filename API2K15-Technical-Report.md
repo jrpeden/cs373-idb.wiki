@@ -29,6 +29,10 @@ The site is currently being hosted on [Rackspace's](http://www.rackspace.com/) c
 
 Our tables are implemented using [Angular UI Grid](http://ui-grid.info/). For Phase 1, the static example data is stored within the controller for the tables themselves. Going forward, the database that we implement will provide more extensive data.
 
+#### Slack
+
+We use [Slack](https://slack.com/) for communication within our project group. Slack is ideal because we can have dedicated channels for specific use cases. This way we never have too much unnecessary information in one place, keeping our discussions focused on specific topics. We have a general channel for communication and issues we found that were relevant to the whole team, a dev channel so we could see a list of all commits made by the entire team as well as issues people opened and closed, and a random channel for any off-topic conversations. Slack also has direct messaging so that when we need to talk to a specific person, we can directly message that team member. Slack also makes it easy to send files and code between team members.
+
 ## Design
 
 [Apiary](https://apiary.io) provides a convenient way to mock up and test a RESTful API. Using the in-site API Blueprint Editor, a mock-up can be generated, documented, and shared with team members. Apiary is very friendly for collaborative design, instant API mock, generating documentation, integrating code samples, debugging, and automated testing. Apiary boasts that using their site, you can write an API in 30 minutes and share the API with your teammates or customers. The API mock allows your users to take your API for a spin without writing any code. Based on their feedback, you can iterate, rinse & repeat. Coding can wait until you know what your developers really need. The API Blueprint is the DNA for your API: powerful, open sourced and developer-friendly. Apiary provides the ease of Markdown combined with the power of automated mock servers, tests, validations, proxies, and code samples in your language bindings.
