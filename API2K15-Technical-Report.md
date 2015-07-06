@@ -27,7 +27,7 @@ The site is currently being hosted on [Rackspace's](http://www.rackspace.com/) c
 		- vendors // contains third party libraries and packages
 	- templates // contains front-end views
 
-Our tables are implemented using [Angular UI Grid](http://ui-grid.info/).
+Our tables are implemented using [Angular UI Grid](http://ui-grid.info/). For Phase 1, the static example data is stored within the controller for the tables themselves. Going forward, the database that we implement will provide more extensive data.
 
 ## Design
 ### Our Restful API
