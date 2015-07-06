@@ -7,9 +7,13 @@ The API2K15 team is:
 + Josh Tiras
 
 ## Introduction
+
 ### The Problem
+
 In our increasingly data-driven daily lives, statistics play a more important role than ever in informing our decisions and opinions. Basketball fans especially are looking for more and more data to support why their favorite player is the best, or why a rival team is actually inferior. While this data is theoretically available online, in practice many sources vary wildly in both quality and format. Inspired by the thoroughness and style of IMDB.com, we aim to present our users with a complete resource for researching statistics and accessing media related to their favorite players, teams, and games. Our initial launch focuses on the 2014-2015 NBA season, since that data is the most current and relevant to our users' interests. In addition to statistics, we provide extensive related media such as player highlights, team social media feeds, and more.
+
 ### Use Cases
+
 At the most basic level, our goal is to provide a typical user a comprehensive page about a player, team, or game. The dominant feature of that page is statistical information collected from the most recent NBA season. In addition, the user can view extensive supplementary media for the topic of the individual page. Since all of the individual pages are extensively linked to related individual pages, the user can move easily from a game page to a team page to a player page as needed. While search functionality will be available, for this phase the user can find all of the related information they need with the smallest possible number of clicks.
 ## Architecture
 
