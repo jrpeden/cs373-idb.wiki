@@ -38,9 +38,12 @@ These are the models we are using, with descriptions of the corresponding attrib
 **Description**: This model represents an individual NBA player and includes performance data, media links, and relationships to other models.
 
 **Attributes**
-+ **attr1** - desc1
-+ **attr2** - desc2
-+ **attr3** - desc3
++ **name** - The player's full name.
++ **position** - The player's position on their team.
++ **player_number** - The player's number on their team.
++ **current_team** - The team that the player was playing for at the end of the season.
++ **age** - The player's current age.
++ **weight** - The player's current weight.
 
 #### Team
 
