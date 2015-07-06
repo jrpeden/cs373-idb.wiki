@@ -34,11 +34,31 @@ Our tables are implemented using [Angular UI Grid](http://ui-grid.info/). For Ph
 ### Models
 These are the models we are using, with descriptions of the corresponding attributes and relationships:
 #### Player
+
 **Description**: This model represents an individual NBA player and includes performance data, media links, and relationships to other models.
+
+**Attributes**
++ **attr1** - desc1
++ **attr2** - desc2
++ **attr3** - desc3
+
 #### Team
+
 **Description**: This model represents one of 30 NBA teams and includes aggregate season data, media links, and relationships to other models.
+
+**Attributes**
++ **attr1** - desc1
++ **attr2** - desc2
++ **attr3** - desc3
+
 #### Game
-**Description**: This model represents one game played during the 2014-2015 season and includes game data, media links, and relationships to other models. 
+
+**Description**: This model represents one game played during the 2014-2015 season and includes game data, media links, and relationships to other models.
+
+**Attributes**
++ **attr1** - desc1
++ **attr2** - desc2
++ **attr3** - desc3
 
 ## Tests
 
