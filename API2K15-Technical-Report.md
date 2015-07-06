@@ -30,8 +30,15 @@ The site is currently being hosted on [Rackspace's](http://www.rackspace.com/) c
 Our tables are implemented using [Angular UI Grid](http://ui-grid.info/). For Phase 1, the static example data is stored within the controller for the tables themselves. Going forward, the database that we implement will provide more extensive data.
 
 ## Design
+
+[Apiary](https://apiary.io) provides a convenient way to mock up and test a RESTful API. Using the in-site API Blueprint Editor, a mock-up can be generated, documented, and shared with team members. Apiary is very friendly for collaborative design, instant API mock, generating documentation, integrating code samples, debugging, and automated testing. Apiary boasts that using their site, you can write an API in 30 minutes and share the API with your teammates or customers. The API mock allows your users to take your API for a spin without writing any code. Based on their feedback, you can iterate, rinse & repeat. Coding can wait until you know what your developers really need. The API Blueprint is the DNA for your API: powerful, open sourced and developer-friendly. Apiary provides the ease of Markdown combined with the power of automated mock servers, tests, validations, proxies, and code samples in your language bindings.
+
 ### Our Restful API
+
+#### API Endpoints
+
 ### Models
+
 These are the models we are using, with descriptions of the corresponding attributes and relationships:
 #### Player
 
