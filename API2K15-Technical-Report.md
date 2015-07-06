@@ -32,6 +32,13 @@ Our tables are implemented using [Angular UI Grid](http://ui-grid.info/). For Ph
 ## Design
 ### Our Restful API
 ### Models
+These are the models we are using, with descriptions of the corresponding attributes and relationships:
+#### Player
+**Description**: This model represents an individual NBA player and includes performance data, media links, and relationships to other models.
+#### Team
+**Description**: This model represents one of 30 NBA teams and includes aggregate season data, media links, and relationships to other models.
+#### Game
+**Description**: This model represents one game played during the 2014-2015 season and includes game data, media links, and relationships to other models. 
 
 ## Tests
 
