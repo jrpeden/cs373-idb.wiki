@@ -33,6 +33,14 @@ The site is currently being hosted on [Rackspace's](http://www.rackspace.com/) c
 
 Our tables are implemented using [Angular UI Grid](http://ui-grid.info/). For Phase 1, the static example data is stored within the controller for the tables themselves. Going forward, the database that we implement will provide more extensive data.
 
+####UI-Router
+
+AngularUI Router is a routing framework for AngularJS, which allows you to organize the parts of your interface into a state machine. Unlike the $route service in the Angular ngRoute module, which is organized around URL routes, UI-Router is organized around states, which may optionally have routes, as well as other behavior, attached.
+
+States are bound to named, nested and parallel views, allowing you to powerfully manage your application's interface.
+
+Check out the sample app: [Sample](http://angular-ui.github.io/ui-router/sample/)
+
 #### Slack
 
 We use [Slack](https://slack.com/) for communication within our project group. Slack is ideal because we can have dedicated channels for specific use cases. This way we never have too much unnecessary information in one place, keeping our discussions focused on specific topics. We have a general channel for communication and issues we found that were relevant to the whole team, a dev channel so we could see a list of all commits made by the entire team as well as issues people opened and closed, and a random channel for any off-topic conversations. Slack also has direct messaging so that when we need to talk to a specific person, we can directly message that team member. Slack also makes it easy to send files and code between team members.
