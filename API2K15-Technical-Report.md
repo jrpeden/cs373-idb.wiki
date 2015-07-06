@@ -59,9 +59,13 @@ These are the models we are using, with descriptions of the corresponding attrib
 **Description**: This model represents one game played during the 2014-2015 season and includes game data, media links, and relationships to other models.
 
 **Attributes**
-+ **attr1** - desc1
-+ **attr2** - desc2
-+ **attr3** - desc3
++ **game_id** - The unique identifying number for the game.
++ **home_team** - The full name of the home team.
++ **home_score** - The home team's score for this game.
++ **away_team** - The full name of the away team.
++ **away_score** - The away team's score for this game.
++ **date** - The date on which the game was played, in "Month DD, YYYY" format.
+
 
 ## Tests
 
