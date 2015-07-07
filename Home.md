@@ -2,6 +2,6 @@
 The API2K15 team is:
 + Perry Feng
 + Brandon Gottesman
-+ Zach Okruhlic
++ Edmund (Zach) Okruhlik
 + John Peden
 + Josh Tiras
