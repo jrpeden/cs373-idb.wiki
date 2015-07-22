@@ -40,10 +40,13 @@ Search results need to be contextual
 5 hours.
 ***
 Wiki documentation needs to explain use cases in which a user would use your website
+
 3 hours.
 ***
 Apiary needs to be cited or paraphrased
+
 2 hours.
 ***
 User needs to be able to easily access different pages of the website
+
 2 hours.
